@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "endpointId": "x-profiles",
+  "templateVersion": "2.0.0",
+  "method": "POST",
+  "path": "/v1/x/profiles",
+  "landingPage": "https://socq.ai/apis/x/profiles",
+  "docsPage": "https://docs.socq.ai",
+  "generatedFrom": "SocQAPI/socq-example-template"
+}

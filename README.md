@@ -1,13 +1,13 @@
 # Twitter Profile Scraper API examples for SocQ
 
-[![Twitter Profile Scraper API](https://img.shields.io/badge/API-Twitter%20Profile%20Scraper%20API-F64C31)](https://socq.ai/apis/x?utm_source=github&utm_medium=repository&utm_campaign=twitter-profile-scraper-api)
+[![Twitter Profile Scraper API](https://img.shields.io/badge/API-Twitter%20Profile%20Scraper%20API-F64C31)](https://socq.ai/apis/x/profiles?utm_source=github&utm_medium=repository&utm_campaign=twitter-profile-scraper-api)
 [![API documentation](https://img.shields.io/badge/Docs-docs.socq.ai-111827)](https://docs.socq.ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563EB)](LICENSE)
 [![Check examples](https://github.com/SocQAPI/twitter-profile-scraper-api/actions/workflows/check.yml/badge.svg)](https://github.com/SocQAPI/twitter-profile-scraper-api/actions/workflows/check.yml)
 
 Resolve one or more public X usernames into profile records containing identity, biography, visual assets, account status, visible audience counts, and collection time.
 
-[Try Twitter Profile Scraper API](https://socq.ai/apis/x?utm_source=github&utm_medium=repository&utm_campaign=twitter-profile-scraper-api)
+[Try Twitter Profile Scraper API](https://socq.ai/apis/x/profiles?utm_source=github&utm_medium=repository&utm_campaign=twitter-profile-scraper-api)
 · [Get an API key](https://socq.ai/dashboard/api-key?utm_source=github&utm_medium=repository&utm_campaign=twitter-profile-scraper-api)
 · [Documentation](https://docs.socq.ai)
 · [All SocQ examples](https://github.com/SocQAPI/socq-examples)
